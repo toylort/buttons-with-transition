@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>button-hover</title>
+
+  <style>
+
+    .click{
+      font-size: larger;
+      font-weight: bold;
+      background-color: lightgoldenrodyellow;
+      color: rgb(255, 135, 153);
+      width: 100px;
+      height: 100px;
+      border-style: solid;
+      border-color: rgb(255, 135, 153);
+      border-width: 5px;
+      border-radius: 50px;
+      transition: opacity 0.1s;
+    }
+    .click:hover{
+      opacity: 0.7;
+      cursor: pointer;
+    }
+    .click:active{
+      font-size: 15px;
+    }
+
+
+    .logIn{
+      font-size: 20px;
+      font-weight: bold;
+      background-color: rgb(245, 169, 169);
+      color: rgb(219, 64, 88);
+      width: 100px;
+      height: 50px;
+      border-style: solid;
+      border-color: rgb(219, 64, 88);
+      border-width: 3px;
+      border-radius: 50px;
+      transition: font-size 0.1s;
+    }
+    .logIn:hover{
+      opacity: 0.7;
+      cursor: pointer;
+    }
+
+    .logIn:active{
+      background-color: rgb(219, 64, 88);
+      color: rgb(245, 169, 169);
+      border-color: rgb(245, 169, 169);
+    }
+
+    .send{
+      font-size: 15px;
+      font-weight: bold;
+      background-color: rgb(0, 0, 0);
+      color: white;
+      width: 100px;
+      height: 50px;
+      border-style: none;
+      border-color: white;
+      border-width: 3px;
+      border-radius: 10px;
+      transition: whith 0.1s, height 0.1s, color 0.1s, background-color 0.1s;
+    }
+    .send:hover{
+      cursor: pointer;
+      width: 110px;
+      height: 55px;
+    }
+
+    .send:active{
+      background-color: white;
+      color: black;
+      border-style: solid;
+      border-color: rgb(0, 0, 0);
+    }
+
+
+    .accept{
+      font-size: 15px;
+      font-weight: bold;
+      background-color: purple;
+      color: rgb(241, 190, 253);
+      width: 200px;
+      height: 40px;
+      border-style: none;
+      border-color: white;
+      border-width: 3px;
+      border-radius: 25px;
+      transition: color 0.1s, background-color 0.1s, font-size 0.1s, box-shasow 0.1s;
+    }
+    .accept:hover{
+      background-color:rgb(97, 24, 107) ;
+      cursor: pointer;
+      box-shadow: 5px 5px 20px purple;
+    }
+
+    .accept:active{
+      background-color: rgb(241, 190, 253);
+      color: purple;
+      border-style: solid;
+      border-color: rgb(97, 24, 107);
+      font-size: 19px;
+    }
+
+
+  </style>
+</head>
+<body>
+  <button class="click">Click</button>
+  <button class="logIn">log In</button>
+  <button class="send">Send</button>
+  <button class="accept">Accept</button>
+ 
+
+</body>
+</html>
